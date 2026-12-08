@@ -68,3 +68,32 @@ body {
     radial-gradient(ellipse 55% 40% at 92% 8%, rgba(243, 224, 213, 0.7), transparent),
     #fef5f2;
 }
+
+.btn-cta {
+  @apply inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-white transition-all duration-300 ease-out;
+  background: linear-gradient(135deg, #8d6b56 0%, #b08968 100%);
+  box-shadow: 0 10px 24px rgba(141, 107, 86, 0.22);
+}
+
+.btn-cta:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+  box-shadow: 0 14px 28px rgba(141, 107, 86, 0.32);
+}
+
+.btn-cta:active {
+  transform: translateY(0);
+}
+
+.btn-cta .btn-cta-icon {
+  transition: transform 0.3s ease-out;
+}
+
+.btn-cta:hover .btn-cta-icon {
+  transform: translateX(3px);
+}
+
+.btn-cta-sm {
+  @apply px-4 py-2 text-sm font-medium;
+  box-shadow: 0 6px 16px rgba(141, 107, 86, 0.18);
+}

@@ -42,6 +42,7 @@ const skillGroups: SkillGroup[] = [
       { icon: "html", label: "HTML5" },
       { icon: "css", label: "CSS3" },
       { icon: "js", label: "JavaScript" },
+      { icon: "react", label: "React" },
       { icon: "wp", label: "WordPress" },
     ],
   },

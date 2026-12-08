@@ -1,4 +1,4 @@
-import { ChevronDown } from "lucide-react";
+import { ArrowRight, ChevronDown } from "lucide-react";
 
 export default function Hero() {
   return (
@@ -44,12 +44,9 @@ export default function Hero() {
           </p>
 
           <div className="animate-fade-up delay-3 mt-5 flex flex-wrap gap-2.5">
-            <a
-              href="#projects"
-              className="inline-flex items-center gap-2 rounded-full bg-[linear-gradient(135deg,#8d6b56_0%,#b08968_100%)] px-5 py-2.5 text-sm font-semibold text-white shadow-[0_10px_24px_rgba(141,107,86,0.28)] transition hover:brightness-[1.04]"
-            >
-              View Projects
-              <ChevronDown size={15} strokeWidth={1.8} />
+            <a href="#projects" className="btn-cta">
+              See my work
+              <ArrowRight size={15} strokeWidth={1.8} className="btn-cta-icon" />
             </a>
           </div>
         </div>

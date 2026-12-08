@@ -4,6 +4,7 @@ const iconSrc: Record<string, string> = {
   html: "/images/icon/html5.png",
   css: "/images/icon/css3.png",
   js: "/images/icon/javascript.png",
+  react: "/images/icon/react.png",
   wp: "/images/icon/wordpress.png",
   cocos: "/images/icon/cocos.png",
   firebase: "/images/icon/firebase.png",

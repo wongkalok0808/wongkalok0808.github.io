@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Menu, X } from "lucide-react";
+import { ArrowRight, Menu, X } from "lucide-react";
 
 const links = [
   { href: "#home", label: "Home" },
@@ -47,11 +47,15 @@ export default function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-brown-muted transition-colors hover:text-brown-deep"
+              className="text-sm font-medium text-brown-muted transition-all duration-300 hover:-translate-y-0.5 hover:text-brown-deep"
             >
               {link.label}
             </a>
           ))}
+          <a href="#projects" className="btn-cta btn-cta-sm">
+            See my work
+            <ArrowRight size={15} strokeWidth={2.2} className="btn-cta-icon" />
+          </a>
         </div>
 
         <button
@@ -82,6 +86,14 @@ export default function Navbar() {
                 {link.label}
               </a>
             ))}
+            <a
+              href="#projects"
+              onClick={() => setOpen(false)}
+              className="btn-cta mt-2 justify-center"
+            >
+              See my work
+              <ArrowRight size={16} className="btn-cta-icon" />
+            </a>
           </div>
         </div>
       </div>
