@@ -214,7 +214,7 @@ export const projects: Project[] = [
       "AI Asset Generation",
       "Accessibility",
     ],
-    image: "/images/project-brain-nmn.png",
+    image: "/images/brain-nmn.png",
     tint: "#eaf4ee",
     glow: "rgba(120, 186, 150, 0.32)",
     tagTone: "bg-[#d4e8db] text-[#3f6b4f]",
@@ -296,7 +296,7 @@ export const projects: Project[] = [
     description:
       "A collaborative household management mobile app connecting employers and domestic helpers through shared schedules, task checklists, and real-time chat.",
     tags: ["Flutter", "Firebase", "Wireframing", "Real-Time Sync"],
-    image: "/images/project-ah-maid.png",
+    image: "/images/ah-maid.png",
     tint: "#eef0f8",
     glow: "rgba(150, 140, 210, 0.3)",
     tagTone: "bg-[#ddd8f0] text-[#4d4570]",

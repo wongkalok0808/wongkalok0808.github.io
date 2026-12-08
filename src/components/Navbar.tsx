@@ -1,11 +1,10 @@
 import { useEffect, useState } from "react";
-import { Download, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 
 const links = [
   { href: "#home", label: "Home" },
   { href: "#projects", label: "Projects" },
   { href: "#skills", label: "Skills" },
-  { href: "#contact", label: "Contact" },
 ];
 
 export default function Navbar() {
@@ -53,13 +52,6 @@ export default function Navbar() {
               {link.label}
             </a>
           ))}
-          <a
-            href="/Isabel_Wong_CV.pdf"
-            className="inline-flex items-center gap-2 rounded-full bg-brown px-4 py-2 text-sm font-medium text-white transition hover:bg-brown-dark"
-          >
-            <Download size={15} strokeWidth={2.2} />
-            Download CV
-          </a>
         </div>
 
         <button
@@ -90,14 +82,6 @@ export default function Navbar() {
                 {link.label}
               </a>
             ))}
-            <a
-              href="/Isabel_Wong_CV.pdf"
-              onClick={() => setOpen(false)}
-              className="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-brown px-4 py-3 text-sm font-medium text-white"
-            >
-              <Download size={16} />
-              Download CV
-            </a>
           </div>
         </div>
       </div>

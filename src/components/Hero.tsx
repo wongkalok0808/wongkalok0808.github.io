@@ -1,4 +1,4 @@
-import { ChevronDown, Download } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 
 export default function Hero() {
   return (
@@ -50,13 +50,6 @@ export default function Hero() {
             >
               View Projects
               <ChevronDown size={15} strokeWidth={1.8} />
-            </a>
-            <a
-              href="/Isabel_Wong_CV.pdf"
-              className="inline-flex items-center gap-2 rounded-full border border-[#8d6b56]/55 bg-transparent px-5 py-2.5 text-sm font-semibold text-[#5c4638] transition hover:border-[#8d6b56] hover:bg-[#fff9f5]"
-            >
-              <Download size={15} strokeWidth={1.8} />
-              Download CV
             </a>
           </div>
         </div>

@@ -46,7 +46,7 @@ const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    title: "Game & Interactive",
+    title: "Game",
     headerIcon: "game",
     items: [{ icon: "cocos", label: "Cocos Creator" }],
   },
@@ -71,7 +71,8 @@ const skillGroups: SkillGroup[] = [
 export default function Skills() {
   return (
     <section id="skills" className="bg-[#fef5f2] pb-16 pt-4 md:pb-24 md:pt-6">
-      <div className="mx-auto w-[90%]">
+      {/* Desktop ~85% screen; shared space / padding / icon size */}
+      <div className="mx-auto w-[90%] max-w-[1400px] md:w-[85%]">
         <div className="mb-8 md:mb-10">
           <h2 className="font-display text-3xl font-semibold text-[#3d2b22] md:text-[2.4rem]">
             <span className="text-[#9a7b5a]">/</span> Skills &amp; Tech Stack
@@ -81,22 +82,22 @@ export default function Skills() {
           </p>
         </div>
 
-        {/*
-          90% container; card group centered as a block.
-          When wrapping, rows start from the left (not centered last row).
-        */}
-        <div className="mx-auto flex w-fit max-w-full flex-wrap items-stretch justify-start gap-4">
+        <div className="mx-auto flex w-fit max-w-full flex-wrap items-stretch justify-start gap-4 md:gap-5">
           {skillGroups.map((group, i) => {
             const HeaderIcon = headerIcons[group.headerIcon];
 
             return (
               <article
                 key={group.title}
-                className="animate-fade-up flex w-fit max-w-full flex-col rounded-[1.5rem] bg-[#fff9f5] px-5 py-5 shadow-[0_12px_36px_rgba(80,52,36,0.1)]"
+                className="animate-fade-up flex w-fit max-w-full flex-col rounded-[1.5rem] bg-[#fff9f5] p-5 shadow-[0_12px_36px_rgba(80,52,36,0.1)]"
                 style={{ animationDelay: `${i * 0.07}s` }}
               >
                 <div className="flex items-center gap-2 whitespace-nowrap text-[#8d6b56]">
-                  <HeaderIcon size={15} strokeWidth={1.9} className="shrink-0" />
+                  <HeaderIcon
+                    size={15}
+                    strokeWidth={1.9}
+                    className="shrink-0"
+                  />
                   <h3 className="text-[13px] font-semibold tracking-wide">
                     {group.title}
                   </h3>
@@ -106,10 +107,10 @@ export default function Skills() {
                   {group.items.map((item) => (
                     <div
                       key={item.label}
-                      className="flex shrink-0 flex-col items-center gap-2 text-center"
+                      className="flex w-14 shrink-0 flex-col items-center gap-2 text-center"
                     >
                       <SkillIcon name={item.icon} className="h-11 w-11" />
-                      <span className="whitespace-nowrap text-[11px] font-medium leading-tight text-[#3d2b22]">
+                      <span className="w-full whitespace-nowrap text-[11px] font-medium leading-tight text-[#3d2b22]">
                         {item.label}
                       </span>
                     </div>
